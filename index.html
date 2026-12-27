@@ -198,18 +198,44 @@ p {
 
 .member:nth-child(even) { transform: rotate(.5deg); }
 
+
 .member .symbol {
   display: grid;
   place-items: center;
   min-height: 105px;
   font-size: 4rem;
   color: var(--cream);
-  background:
-    radial-gradient(circle, #5a1117 0, #171010 70%);
+  background: radial-gradient(circle, #5a1117 0, #171010 70%);
   border-bottom: 3px solid var(--red);
   text-shadow: 3px 3px var(--red);
 }
 
+.member-photo {
+  height: 180px;
+  width: 100%;
+  background-image: url("toxoplanet-bandfoto.png");
+  background-size: 400% 100%;
+  background-repeat: no-repeat;
+  border: 2px solid var(--cream);
+}
+
+.member-photo.mario {
+  background-position: 0% center;
+}
+
+.member-photo.mathias {
+  background-position: 33.333% center;
+}
+
+.member-photo.lucien {
+  background-position: 66.667% center;
+}
+
+.member-photo.christian {
+  background-position: 100% center;
+}
+
+  
 .member h3 {
   color: var(--red);
   margin: 15px 0 3px;
@@ -340,30 +366,31 @@ footer p {
 <section id="band">
   <h2>Die Besatzung</h2>
   <div class="cards">
+    
+<article class="member">
+  <div class="member-photo mario"></div>
+  <h3>Mario Tresch</h3>
+  <p>Gitarre</p>
+</article>
 
-    <article class="member">
-      <div class="symbol">🎸</div>
-      <h3>Mario Tresch</h3>
-      <p>Gitarre</p>
-    </article>
+<article class="member">
+  <div class="member-photo mathias"></div>
+  <h3>Mathias Gnos</h3>
+  <p>Gesang</p>
+</article>
 
-    <article class="member">
-      <div class="symbol">🥁</div>
-      <h3>Lucien Rahm</h3>
-      <p>Drums</p>
-    </article>
+<article class="member">
+  <div class="member-photo lucien"></div>
+  <h3>Lucien Rahm</h3>
+  <p>Drums</p>
+</article>
 
-    <article class="member">
-      <div class="symbol">🎤</div>
-      <h3>Matthias Gnos</h3>
-      <p>Gesang</p>
-    </article>
+<article class="member">
+  <div class="member-photo christian"></div>
+  <h3>Christian Trummer</h3>
+  <p>Bass</p>
+</article>
 
-    <article class="member">
-      <div class="symbol">🎸</div>
-      <h3>Christian Trummer</h3>
-      <p>Bass</p>
-    </article>
 
   </div>
 </section>
