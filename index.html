@@ -1,1 +1,344 @@
 
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Toxoplanet – Punk, Metal & pure Energie</title>
+<meta name="description" content="Toxoplanet – Punk, Metal und pure Energie. Gegründet 2021.">
+<style>
+:root {
+  --red:#ed202b;
+  --dark:#090909;
+  --cream:#f3e8d5;
+  --panel:#191716;
+}
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body {
+  margin:0;
+  background:
+    radial-gradient(ellipse at 15% 20%, #501014 0, transparent 35%),
+    radial-gradient(ellipse at 90% 55%, #3c080b 0, transparent 35%),
+    var(--dark);
+  color:var(--cream);
+  font-family:Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+  line-height:1.6;
+}
+a { color:inherit; text-decoration:none; }
+header {
+  text-align:center;
+  padding:35px 20px 20px;
+  border-bottom:5px solid var(--red);
+  background:
+    radial-gradient(circle at 50% 20%, #5d1015, transparent 55%),
+    linear-gradient(135deg,#080808,#210609,#080808);
+  position:relative;
+  overflow:hidden;
+}
+header:before {
+  content:"☢";
+  position:absolute;
+  right:4%;
+  top:5px;
+  color:#a71920;
+  font-size:110px;
+  opacity:.28;
+  transform:rotate(-15deg);
+}
+.band-logo {
+  display:block;
+  width:min(90%,1000px);
+  height:auto;
+  margin:0 auto 10px;
+  filter:drop-shadow(0 0 18px #ed202b);
+}
+.tagline {
+  display:inline-block;
+  background:var(--cream);
+  color:#111;
+  padding:7px 24px;
+  font-size:clamp(18px,3vw,30px);
+  font-weight:1000;
+  transform:rotate(-1deg);
+  text-transform:uppercase;
+}
+nav {
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:0;
+  background:#111;
+  border-bottom:2px solid var(--cream);
+  position:sticky;
+  top:0;
+  z-index:10;
+}
+nav a {
+  padding:13px 18px;
+  font-size:18px;
+  text-transform:uppercase;
+  transition:.2s;
+}
+nav a:hover {
+  background:var(--red);
+  color:#090909;
+  transform:skew(-5deg);
+}
+main {
+  max-width:1200px;
+  margin:auto;
+  padding:35px 22px;
+}
+h1,h2,h3 {
+  text-transform:uppercase;
+  line-height:1.05;
+}
+h1 {
+  color:var(--red);
+  font-size:clamp(42px,7vw,78px);
+  margin:0 0 20px;
+  text-shadow:4px 4px #41090d;
+  transform:rotate(-1deg);
+}
+h2 {
+  color:var(--red);
+  font-size:clamp(30px,5vw,48px);
+  border-bottom:4px solid var(--red);
+  padding-bottom:10px;
+  margin:0 0 24px;
+  text-shadow:2px 2px #350609;
+}
+h3 { color:var(--red); font-size:23px; }
+p {
+  font-family:Arial,Helvetica,sans-serif;
+  font-size:16px;
+}
+section { padding:35px 0; scroll-margin-top:65px; }
+.intro-grid {
+  display:grid;
+  grid-template-columns:1.5fr 1fr;
+  gap:35px;
+  align-items:start;
+}
+.quote {
+  background:var(--cream);
+  color:#111;
+  padding:22px;
+  border-left:8px solid var(--red);
+  font-family:Arial,sans-serif;
+  font-weight:bold;
+  transform:rotate(-1deg);
+  margin-top:25px;
+}
+.panel {
+  background:linear-gradient(145deg,#211d1b,#101010);
+  border:2px solid var(--cream);
+  padding:20px;
+  box-shadow:6px 6px 0 #5c1117;
+  margin-bottom:25px;
+}
+.panel h2 { font-size:30px; }
+.member-grid {
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:16px;
+}
+.member {
+  text-align:center;
+  background:var(--panel);
+  border:2px solid var(--cream);
+  padding:18px 10px;
+  box-shadow:4px 4px 0 var(--red);
+}
+.member .symbol {
+  font-size:55px;
+  color:var(--red);
+  line-height:1.4;
+  text-shadow:2px 2px #000;
+}
+.member h3 { margin:5px 0; font-size:19px; }
+.member p { margin:0; }
+.content-grid {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:25px;
+}
+.news-item,.date-item {
+  border-bottom:1px solid #76675a;
+  padding:12px 0;
+  font-family:Arial,sans-serif;
+}
+.news-item strong { color:var(--red); }
+.date-item strong { color:var(--cream); }
+.media-placeholder {
+  min-height:150px;
+  border:2px dashed #a84a4e;
+  background:repeating-linear-gradient(135deg,#171313,#171313 12px,#211719 12px,#211719 24px);
+  display:grid;
+  place-items:center;
+  text-align:center;
+  padding:20px;
+  color:var(--cream);
+  font-size:22px;
+  text-transform:uppercase;
+}
+.photo-grid {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:15px;
+}
+.photo-grid img {
+  width:100%;
+  height:210px;
+  object-fit:cover;
+  border:3px solid var(--cream);
+}
+.contact {
+  text-align:center;
+  background:var(--red);
+  color:#090909;
+  padding:30px;
+  transform:rotate(-.5deg);
+}
+.contact h2 { color:#090909; border-color:#090909; }
+.contact a {
+  display:inline-block;
+  background:#090909;
+  color:var(--cream);
+  padding:12px 25px;
+  font-size:20px;
+  margin-top:10px;
+}
+footer {
+  text-align:center;
+  padding:35px 15px;
+  border-top:5px solid var(--red);
+  background:#050505;
+  text-transform:uppercase;
+  letter-spacing:2px;
+}
+@media(max-width:750px) {
+  .intro-grid,.content-grid { grid-template-columns:1fr; }
+  .member-grid { grid-template-columns:repeat(2,1fr); }
+  .photo-grid { grid-template-columns:repeat(2,1fr); }
+  nav a { padding:10px 11px; font-size:15px; }
+}
+@media(max-width:420px) {
+  .member-grid { grid-template-columns:1fr 1fr; }
+  .photo-grid { grid-template-columns:1fr; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <img src="toxoplanet-logo.png" alt="Toxoplanet" class="band-logo">
+  <div class="tagline">Punk, Metal & pure Energie</div>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#band">Band</a>
+  <a href="#musik">Musik</a>
+  <a href="#live">Live</a>
+  <a href="#videos">Videos</a>
+  <a href="#fotos">Fotos</a>
+  <a href="#news">News</a>
+  <a href="#kontakt">Kontakt</a>
+</nav>
+
+<main>
+<section id="home">
+  <div class="intro-grid">
+    <div>
+      <h1>Willkommen auf Toxoplanet</h1>
+      <p>Gegründet 2021, verbindet Toxoplanet rohe Energie und kompromisslose Riffs mit der Attitüde des Punk und der Härte des Metal.</p>
+      <p>Die Songs handeln von Gesellschaftskritik, Widerstand, Selbstakzeptanz und Vielfalt. Direkt, laut und ohne Kompromisse.</p>
+      <div class="quote">
+        «Toxoplanet» – bestehend aus zwei ungezügelten Urner Altpunkern (Mikro, E-Gitarre) und zwei wildgewordenen Luzerner Rock'n'Rollern (E-Bass, Drums) – fordert die Hörerschaft durch rasantes Chaos, bewährte Banalität und gesellschaftshinterfragende Kernaussagen. Wer diesen Planeten bereist, wird ihn nur als veränderter Mensch wieder verlassen können.
+      </div>
+    </div>
+    <div>
+      <div class="panel" id="news">
+        <h2>☄ News</h2>
+        <p>Hier erscheinen bald Neuigkeiten, neue Songs und Updates von Toxoplanet.</p>
+      </div>
+      <div class="panel" id="live">
+        <h2>⚡ Next Live</h2>
+        <p>Neue Konzertdaten werden hier veröffentlicht.</p>
+      </div>
+      <div class="panel">
+        <h2>☢ Vergangene Anlässe</h2>
+        <p>Hier entsteht unser Konzertarchiv.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="band">
+  <h2>Die Besatzung</h2>
+  <div class="member-grid">
+    <div class="member">
+      <div class="symbol">⚡</div>
+      <h3>Mario Tresch</h3>
+      <p>Gitarre</p>
+    </div>
+    <div class="member">
+      <div class="symbol">🥁</div>
+      <h3>Lucien Rahm</h3>
+      <p>Drums</p>
+    </div>
+    <div class="member">
+      <div class="symbol">🎤</div>
+      <h3>Matthias Gnos</h3>
+      <p>Gesang</p>
+    </div>
+    <div class="member">
+      <div class="symbol">🎸</div>
+      <h3>Christian Trummer</h3>
+      <p>Bass</p>
+    </div>
+  </div>
+</section>
+
+<section id="musik">
+  <h2>Musik</h2>
+  <div class="panel">
+    <p>Hier findest du bald unsere Songs und Veröffentlichungen.</p>
+  </div>
+</section>
+
+<section id="videos">
+  <h2>Videos</h2>
+  <div class="content-grid">
+    <div class="media-placeholder">▶ Platz für Livevideo</div>
+    <div class="media-placeholder">▶ Platz für Musikvideo</div>
+  </div>
+</section>
+
+<section id="fotos">
+  <h2>Fotos</h2>
+  <div class="photo-grid">
+    <div class="media-placeholder">Bandfotos</div>
+    <div class="media-placeholder">Livebilder</div>
+    <div class="media-placeholder">Backstage</div>
+  </div>
+</section>
+
+<section id="kontakt">
+  <div class="contact">
+    <h2>Kontakt & Booking</h2>
+    <p>Du willst Toxoplanet auf deiner Bühne? Melde dich bei uns!</p>
+    <a href="mailto:toxoplanet@example.com">Booking-Anfrage senden</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  TOXOPLANET · PUNK · METAL · PURE ENERGIE
+</footer>
+
+</body>
+</html>
+
