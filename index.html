@@ -1,4 +1,4 @@
-
+```html
 <!DOCTYPE html>
 <html lang="de">
 <head>
@@ -10,15 +10,19 @@
 <style>
 :root {
   --red: #ed202b;
-  --dark: #090909;f
+  --dark: #090909;
   --cream: #f3e8d5;
   --panel: #171514;
-  --muted: #b9aa98;
+  --muted: #c9bba9;
 }
 
-* { box-sizing: border-box; }
+* {
+  box-sizing: border-box;
+}
 
-html { scroll-behavior: smooth; }
+html {
+  scroll-behavior: smooth;
+}
 
 body {
   margin: 0;
@@ -31,7 +35,18 @@ body {
   line-height: 1.5;
 }
 
-a { color: inherit; text-decoration: none; }
+/* Allgemeine Textfarben */
+p,
+li,
+.news-item,
+.event-item {
+  color: var(--cream);
+}
+
+a {
+  color: var(--cream);
+  text-decoration: none;
+}
 
 .hero {
   position: relative;
@@ -62,13 +77,14 @@ nav {
 }
 
 nav a {
+  color: var(--cream);
   padding: 5px 9px;
   transform: skew(-7deg);
   transition: .2s;
 }
 
 nav a:hover {
-  color: var(--dark);
+  color: white;
   background: var(--red);
 }
 
@@ -116,7 +132,8 @@ h3 {
 p {
   font-family: Arial, sans-serif;
   font-size: 1rem;
-  line-height: 1.55;
+  line-height: 1.6;
+  color: var(--cream);
 }
 
 .intro-grid {
@@ -132,9 +149,17 @@ p {
   border: 3px solid var(--cream);
   padding: 22px;
   box-shadow: 7px 7px 0 #5b1015;
+  color: var(--cream);
 }
 
-.panel p { margin-bottom: 0; }
+.panel p {
+  color: var(--cream);
+  margin-bottom: 0;
+}
+
+.panel strong {
+  color: var(--cream);
+}
 
 .quote {
   margin-top: 25px;
@@ -158,17 +183,21 @@ p {
   font-size: 1.1rem;
 }
 
-.news-item, .event-item {
+.news-item,
+.event-item {
   padding: 13px 0;
   border-bottom: 1px solid #51423b;
   font-family: Arial, sans-serif;
-}
-
-.news-item strong, .event-item strong {
   color: var(--cream);
 }
 
-.news-item p {
+.news-item strong,
+.event-item strong {
+  color: var(--cream);
+}
+
+.news-item p,
+.event-item p {
   color: var(--muted);
   margin-top: 5px;
 }
@@ -201,7 +230,7 @@ p {
     );
   border: 3px dashed #9d8874;
   font-family: Arial, sans-serif;
-  color: var(--muted);
+  color: var(--cream);
 }
 
 .gallery-grid {
@@ -251,13 +280,15 @@ footer p {
 }
 
 @media (max-width: 800px) {
-  .intro-grid, .two-col {
+  .intro-grid,
+  .two-col {
     grid-template-columns: 1fr;
   }
 }
 
 @media (max-width: 550px) {
-  .gallery-grid, .video-grid {
+  .gallery-grid,
+  .video-grid {
     grid-template-columns: 1fr;
   }
 
@@ -266,9 +297,13 @@ footer p {
     font-size: .9rem;
   }
 
-  section { padding-top: 35px; }
+  section {
+    padding-top: 35px;
+  }
 
-  .hero img { max-height: 400px; }
+  .hero img {
+    max-height: 400px;
+  }
 }
 </style>
 </head>
@@ -296,7 +331,9 @@ footer p {
   <div class="intro-grid">
     <div>
       <h1>Willkommen auf Toxoplanet</h1>
+
       <p>Gegründet 2021, verbindet Toxoplanet rohe Energie und kompromisslose Riffs mit der Attitüde des Punk und der Härte des Metal.</p>
+
       <p>Die Songs handeln von Gesellschaftskritik, Widerstand, Selbstakzeptanz und Vielfalt. Direkt, laut und ohne Kompromisse.</p>
 
       <div class="quote">
@@ -307,6 +344,7 @@ footer p {
     <aside class="panel" id="news">
       <span class="tag">Aktuell</span>
       <h2>News</h2>
+
       <div class="news-item">
         <strong>Hier kommt eure nächste News hin.</strong>
         <p>Neue Songs, Studio-Updates oder andere Neuigkeiten werden hier veröffentlicht.</p>
@@ -332,10 +370,12 @@ footer p {
 
 <section id="live">
   <h2>Live & Konzertarchiv</h2>
+
   <div class="two-col">
     <div class="panel">
       <span class="tag">Next Live</span>
       <h3>Kommende Konzerte</h3>
+
       <div class="event-item">
         <strong>Neue Konzertdaten folgen</strong>
         <p>Hier erscheinen eure nächsten Auftritte.</p>
@@ -345,6 +385,7 @@ footer p {
     <div class="panel">
       <span class="tag">Archiv</span>
       <h3>Vergangene Anlässe</h3>
+
       <div class="event-item">
         <strong>Konzertarchiv</strong>
         <p>Hier sammeln wir eure vergangenen Auftritte.</p>
@@ -355,6 +396,7 @@ footer p {
 
 <section id="videos">
   <h2>Videos</h2>
+
   <div class="video-grid">
     <div class="placeholder">Live-Video 1 folgt</div>
     <div class="placeholder">Live-Video 2 folgt</div>
@@ -363,6 +405,7 @@ footer p {
 
 <section id="fotos">
   <h2>Fotos & Bandalltag</h2>
+
   <div class="gallery-grid">
     <div class="placeholder">Bandfoto</div>
     <div class="placeholder">Live-Auftritt</div>
@@ -373,6 +416,7 @@ footer p {
 
 <section id="kontakt">
   <h2>Kontakt</h2>
+
   <div class="panel">
     <p>Für Konzertanfragen und Booking freuen wir uns auf deine Nachricht.</p>
     <p><strong>Booking:</strong> [E-Mail-Adresse ergänzen]</p>
@@ -388,3 +432,4 @@ footer p {
 
 </body>
 </html>
+```
